@@ -49,7 +49,7 @@ public class CollectibleCoin : MonoBehaviour
 
         // Hide coin and destroy
         GetComponent<Collider>().enabled = false;
-        GetComponentInChildren<SpriteRenderer>().enabled = false;
+        GetComponentInChildren<MeshRenderer>().enabled = false;
         Destroy(gameObject, destroyDelay);
     }
 
